@@ -1,0 +1,37 @@
+# JMeter files
+apache-jmeter-*.tgz
+apache-jmeter-*/
+
+# Test results
+reports/*.jtl
+reports/*.log
+reports/*.txt
+
+# Docker volumes
+postgres_data/
+
+# Node.js
+nodejs-app/node_modules/
+nodejs-app/.env
+nodejs-app/database.sqlite
+
+# Golang
+golang-app/main
+golang-app/*.exe
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp 
